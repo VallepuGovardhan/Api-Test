@@ -1,1 +1,1 @@
-Leraning Gihub with basci https methods
+Microservices are small, independent services that each handle a specific business function
